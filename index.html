@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangkok 4N3Đ — 3 phương án</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e3e0d8;--ac:#c2410c;--ac2:#0f766e;--soft:#fff4ec}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#1d1d1f;color:#fff;padding:28px 18px 20px}
+header h1{margin:0 0 6px;font-size:26px}
+header p{margin:0;color:#c9c9cf;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 10px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:14px;padding:6px 10px;border-radius:8px}
+nav a:hover{background:var(--soft)}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{margin:22px 0}
+h2{font-size:21px;margin:0 0 12px;border-left:4px solid var(--ac);padding-left:10px}
+h3{margin:0 0 4px;font-size:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.note{background:var(--soft);border:1px solid #f3d3bd;border-radius:10px;padding:10px 14px;font-size:14px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.plan{cursor:pointer;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px;text-align:left;font:inherit;color:inherit}
+.plan.on{border-color:var(--ac);background:var(--soft)}
+.plan b{font-size:17px;display:block}
+.plan .bud{color:var(--ac);font-weight:700;margin-top:6px}
+.plan small{color:var(--mute);display:block}
+.toggle{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.toggle button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+.toggle button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.day{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+.day>h3{background:#1d1d1f;color:#fff;padding:10px 16px;margin:0}
+.day>h3 span{color:#f5b48a;font-weight:400;font-size:14px;margin-left:6px}
+.it{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:12px 16px;border-top:1px solid var(--line)}
+.it:first-of-type{border-top:0}
+.tm{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.it h4{margin:0 0 3px;font-size:16px}
+.it p{margin:2px 0;font-size:14.5px}
+.meta{font-size:13.5px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:600}
+.map{display:inline-block;margin-top:5px;font-size:13px;text-decoration:none;color:var(--ac2);border:1px solid #99d5cf;border-radius:6px;padding:2px 8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f0ede6}
+.food{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:10px}
+.food .card h3 small{color:var(--mute);font-weight:400;font-size:13px}
+ul.chk{list-style:none;padding:0;margin:0}
+ul.chk li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:6px}
+ul.chk label{display:flex;gap:10px;cursor:pointer}
+ul.chk input{width:18px;height:18px;margin-top:3px;flex:none}
+ul.chk li.done{opacity:.55;text-decoration:line-through}
+.ph td:nth-child(2){font-weight:600}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:24px}
+@media(max-width:560px){.it{grid-template-columns:50px 1fr}header h1{font-size:22px}}
+@media print{nav,.toggle,.plans{display:none}.day{break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🇹🇭 Bangkok 4 ngày 3 đêm</h1>
+  <p>3 phương án · mọi điểm chơi trong bán kính ~20 km quanh trung tâm · giờ Thái = giờ Việt Nam (UTC+7)</p>
+</header>
+<nav>
+  <a href="#pa">3 phương án</a><a href="#lich">Lịch chi tiết</a><a href="#an">Món phải ăn</a>
+  <a href="#cb">Chuẩn bị</a><a href="#dl">Đi lại</a><a href="#cp">Chi phí</a><a href="#tt">Tiếng Thái</a><a href="#lu">Lưu ý</a>
+</nav>
+<main>
+
+<div class="note">⚠️ Giá vé, giờ mở cửa và địa chỉ quán là thông tin tổng hợp, <b>chưa kiểm tra cho năm 2026</b>. Trước ngày đi bấm nút <b>📍 Bản đồ</b> để xem giờ mở cửa và đánh giá mới nhất trên Google Maps. Tiền: <b>฿ = baht</b>, 1 ฿ ≈ 780–800 đ (tra lại tỷ giá lúc đi).</div>
+
+<section id="pa">
+  <h2>3 phương án</h2>
+  <div class="plans" id="plans"></div>
+  <table style="margin-top:12px">
+    <tr><th></th><th>A · Tiết kiệm</th><th>B · Cân bằng</th><th>C · Thoải mái</th></tr>
+    <tr><td>Ở đâu</td><td>Banglamphu (gần Khao San)</td><td>Asok / Phrom Phong (Sukhumvit)</td><td>Khách sạn 5 sao ven sông Chao Phraya</td></tr>
+    <tr><td>Đi lại</td><td>Xe buýt, tàu thuyền, đi bộ</td><td>Tàu BTS/MRT + Grab</td><td>Grab, xe/thuyền khách sạn</td></tr>
+    <tr><td>Ăn</td><td>Hàng rong, quán bình dân</td><td>Quán nổi tiếng + chợ đêm</td><td>Jay Fai, du thuyền ăn tối, nhà hàng view sông</td></tr>
+    <tr><td>Hợp với</td><td>Thích phố cổ, tiết kiệm</td><td>Lần đầu đi, muốn đủ cả ăn–chơi–mua</td><td>Nghỉ dưỡng, đi cặp đôi/gia đình</td></tr>
+    <tr><td>Ước tính/người*</td><td><b>8–11 triệu</b></td><td><b>12–18 triệu</b></td><td><b>25–38 triệu</b></td></tr>
+  </table>
+  <p class="meta">* Gồm vé máy bay khứ hồi từ TP.HCM, 2 người chung phòng, chưa tính mua sắm. Là số ước tính.</p>
+</section>
+
+<section id="lich">
+  <h2>Lịch chi tiết — <span id="planName"></span></h2>
+  <div class="toggle" id="wk">
+    <span class="meta" style="align-self:center">Ngày 3 rơi vào:</span>
+    <button data-w="we" class="on">Thứ Bảy / Chủ nhật</button>
+    <button data-w="wd">Ngày thường (T2–T6)</button>
+  </div>
+  <div id="days"></div>
+</section>
+
+<section id="an">
+  <h2>Các món phải ăn</h2>
+  <div class="food" id="food"></div>
+</section>
+
+<section id="cb">
+  <h2>Chuẩn bị trước khi đi <small class="meta">(tick lưu lại trên máy)</small></h2>
+  <ul class="chk" id="chk"></ul>
+</section>
+
+<section id="dl">
+  <h2>Đi lại trong Bangkok</h2>
+  <table>
+    <tr><th>Phương tiện</th><th>Dùng khi</th><th>Giá khoảng</th></tr>
+    <tr><td>Airport Rail Link (ARL)</td><td>Sân bay Suvarnabhumi ↔ Makkasan / Phaya Thai, 6:00–24:00, ~26 phút</td><td>15–45 ฿</td></tr>
+    <tr><td>BTS (tàu trên cao) / MRT (tàu điện ngầm)</td><td>Siam, Sukhumvit, Silom, Chatuchak, Yaowarat (MRT Wat Mangkon), Hoàng cung (MRT Sanam Chai)</td><td>17–65 ฿/lượt</td></tr>
+    <tr><td>Tàu Chao Phraya Express (cờ cam)</td><td>Chạy dọc sông: Sathorn – Ratchawong (Yaowarat) – Tha Tien (Wat Pho) – Tha Chang – Phra Athit (Khao San)</td><td>~16 ฿</td></tr>
+    <tr><td>Phà qua sông</td><td>Tha Tien ↔ Wat Arun</td><td>~5 ฿</td></tr>
+    <tr><td>Tàu kênh Saen Saep</td><td>Phan Fa Lilat (Núi Vàng) ↔ Pratunam ↔ Asok, né kẹt xe</td><td>~10–20 ฿</td></tr>
+    <tr><td>Grab / Bolt</td><td>Đi tới nơi không có tàu, đi tối khuya. Bolt thường rẻ hơn</td><td>80–200 ฿ trong nội đô</td></tr>
+    <tr><td>Taxi</td><td>Bắt buộc bật đồng hồ (“meter please”); từ chối thì đổi xe</td><td>Mở cửa 35 ฿</td></tr>
+    <tr><td>Tuk-tuk</td><td>Trải nghiệm 1 lần, chốt giá TRƯỚC khi lên</td><td>100–200 ฿/đoạn ngắn</td></tr>
+  </table>
+  <p class="meta">Giờ cao điểm 7:00–9:30 và 16:30–19:30 kẹt xe nặng → ưu tiên tàu.</p>
+</section>
+
+<section id="cp">
+  <h2>Chi phí tham khảo</h2>
+  <table>
+    <tr><th>Khoản</th><th>Giá khoảng</th></tr>
+    <tr><td>Vé Hoàng cung + Wat Phra Kaew</td><td>500 ฿</td></tr>
+    <tr><td>Vé Wat Pho / Wat Arun</td><td>300 ฿ / 200 ฿</td></tr>
+    <tr><td>Một đĩa ăn đường phố</td><td>50–100 ฿</td></tr>
+    <tr><td>Quán nổi tiếng (Thipsamai, Go-Ang…)</td><td>80–250 ฿/món</td></tr>
+    <tr><td>Massage Thái 1 giờ (tiệm thường / chuỗi tốt)</td><td>250–400 ฿ / 500–900 ฿</td></tr>
+    <tr><td>Nước suối 7-Eleven / trà Thái</td><td>10–15 ฿ / 40–70 ฿</td></tr>
+    <tr><td>eSIM du lịch 8 ngày</td><td>~150–300 nghìn đồng</td></tr>
+  </table>
+</section>
+
+<section id="tt">
+  <h2>Câu tiếng Thái dùng ngay</h2>
+  <p class="meta">Nam nói cuối câu “khráp”, nữ nói “khá”.</p>
+  <table class="ph">
+    <tr><th>Nghĩa</th><th>Đọc</th></tr>
+    <tr><td>Xin chào</td><td>Sa-wát-đi khráp</td></tr>
+    <tr><td>Cảm ơn</td><td>Khọp khun khráp</td></tr>
+    <tr><td>Bao nhiêu tiền?</td><td>Thâu rài khráp?</td></tr>
+    <tr><td>Bớt chút được không?</td><td>Lốt đai mảy?</td></tr>
+    <tr><td>Không cay</td><td>Mải phết</td></tr>
+    <tr><td>Cay ít thôi</td><td>Phết nít nòi</td></tr>
+    <tr><td>Ngon quá</td><td>A-ròi mạc</td></tr>
+    <tr><td>Tính tiền</td><td>Chéc bin</td></tr>
+    <tr><td>Nhà vệ sinh ở đâu?</td><td>Hoọng nám dù thi nảy?</td></tr>
+    <tr><td>Không lấy, cảm ơn</td><td>Mải au, khọp khun</td></tr>
+  </table>
+</section>
+
+<section id="lu">
+  <h2>Lưu ý quan trọng</h2>
+  <div class="card">
+    <p>🚫 <b>Thuốc lá điện tử (vape) bị CẤM ở Thái</b> — mang theo hoặc hút có thể bị phạt nặng, bị giữ người. Không mang.</p>
+    <p>🛺 Ai đó nói “Hoàng cung hôm nay đóng cửa, lên xe tôi chở đi chỗ khác” → <b>lừa</b>. Đi thẳng tới cổng, hỏi quầy vé.</p>
+    <p>👑 Không bình luận, đùa về Hoàng gia; không giẫm lên tiền (có hình nhà vua); không chạm đầu người khác.</p>
+    <p>👕 Chùa và Hoàng cung: quần dài hoặc váy qua gối, áo che vai, cởi giày khi vào điện thờ.</p>
+    <p>🚕 Taxi không chịu bật đồng hồ, tuk-tuk chào giá rẻ bất thường (dẫn đi tiệm đá quý) → từ chối.</p>
+    <p>💧 Uống nước đóng chai; đá trong quán đường phố thường là đá công nghiệp, dùng được.</p>
+    <p>🛂 <b>Nhập cảnh:</b> người Việt được miễn thị thực đi du lịch ngắn ngày (thời hạn đã đổi vài lần, kiểm tra lại trước khi đi). Hộ chiếu còn hạn trên 6 tháng. Khai <b>thẻ nhập cảnh điện tử TDAC</b> trong vòng 3 ngày trước khi tới: <a href="https://tdac.immigration.go.th" target="_blank" rel="noopener">tdac.immigration.go.th</a> (chỉ khai trên trang chính thức này, miễn phí).</p>
+  </div>
+  <div class="card">
+    <h3>☎️ Khẩn cấp</h3>
+    <p>Cảnh sát du lịch: <b>1155</b> (có tiếng Anh) · Cấp cứu: <b>1669</b></p>
+    <p>Đại sứ quán Việt Nam: 83/1 Wireless Road (đường Witthayu), Lumpini, Pathum Wan, Bangkok <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Embassy+of+Vietnam+Bangkok">📍 Bản đồ</a></p>
+  </div>
+</section>
+
+</main>
+<footer>Lịch du lịch cá nhân · tạo 05/12/2026</footer>
+
+<script>
+const PLANS = {
+A:{name:"A · Tiết kiệm — phố cổ", tag:"Ở Banglamphu, đi bộ + tàu thuyền", bud:"8–11 triệu/người", days:[
+ {t:"Ngày 1",s:"Tới nơi · Khao San về đêm",it:[
+  {t:"12:00",n:"Đáp sân bay",d:"Qua nhập cảnh (đã khai TDAC). Mua SIM/eSIM nếu chưa có, đổi ít tiền ở quầy SuperRich hoặc rút ATM.",a:"Suvarnabhumi (BKK) hoặc Don Mueang (DMK)",m:0},
+  {t:"13:30",n:"Xe buýt sân bay về Khao San",d:"Từ BKK: xe S1 thẳng ra Khao San (~1 giờ). Từ DMK: xe A4 (~45–60 phút). Rẻ nhất, có chỗ để vali.",a:"Bến xe buýt tầng 1 sân bay",c:"~50–60 ฿",m:0},
+  {t:"15:00",n:"Nhận phòng khu Banglamphu",d:"Chọn khách sạn ở đường Phra Athit, Samsen hoặc Rambuttri — yên hơn Khao San mà vẫn đi bộ được. Đặt trên Agoda/Booking, xem đánh giá ≥ 8.",a:"Rambuttri / Phra Athit, Phra Nakhon",c:"500–900 nghìn đ/đêm/phòng",m:"Rambuttri Road Bangkok"},
+  {t:"16:45",n:"Pháo đài Phra Sumen & công viên Santichaiprakan",d:"Ngồi ven sông Chao Phraya ngắm hoàng hôn (tháng 12 mặt trời lặn ~17:50).",a:"Phra Athit Rd, Chana Songkhram, Phra Nakhon",g:"Đi bộ",c:"Miễn phí",m:"Santichaiprakan Park Bangkok"},
+  {t:"18:15",n:"Ăn tối: Krua Apsorn",d:"Quán cơm Thái nổi tiếng: trứng chiên thịt cua, cua xào ớt vàng, cà ri xanh. Đóng cửa sớm (~19:30–20:00) và có ngày nghỉ — kiểm tra trước.",a:"169 Dinso Rd, Bowon Niwet, Phra Nakhon",g:"Tuk-tuk/Grab ~5 phút",c:"150–350 ฿/món"},
+  {t:"20:00",n:"Dạo Khao San & Rambuttri về đêm",d:"Ăn vặt: roti chuối, xoài, pad thai xe đẩy, nước ép. Massage chân 1 giờ rồi về ngủ.",a:"Khao San Rd, Talat Yot, Phra Nakhon",g:"Đi bộ",c:"Massage 250–350 ฿",m:"Khao San Road Bangkok"}]},
+ {t:"Ngày 2",s:"Hoàng cung · Wat Pho · Wat Arun · Yaowarat",it:[
+  {t:"07:30",n:"Ăn sáng: moo ping + xôi",d:"Thịt heo xiên nướng ở xe đẩy đầu hẻm, thêm ly cà phê Thái đá.",c:"40–60 ฿",m:0},
+  {t:"08:30",n:"Hoàng cung + chùa Phật Ngọc (Wat Phra Kaew)",d:"Tới lúc mở cửa cho đỡ nắng, đỡ đông. Ở 2–2,5 giờ. Mặc quần dài, áo che vai.",a:"Na Phra Lan Rd, Phra Borom Maha Ratchawang, Phra Nakhon",g:"Đi bộ ~20 phút hoặc tuk-tuk",c:"500 ฿ · mở 8:30–15:30",m:"Grand Palace Bangkok"},
+  {t:"11:00",n:"Wat Pho — tượng Phật nằm",d:"Tượng Phật nằm dát vàng dài 46 m. Có thể massage ở trường massage trong chùa (30–60 phút).",a:"2 Sanam Chai Rd, Phra Borom Maha Ratchawang, Phra Nakhon",g:"Đi bộ 10 phút từ cổng nam Hoàng cung",c:"300 ฿ · massage ~300–500 ฿",m:"Wat Pho Bangkok"},
+  {t:"12:30",n:"Trưa: Pad Thai Thipsamai",d:"Pad Thai lâu đời nhất Bangkok. Gọi pad thai bọc trứng + nước cam ép. Hay xếp hàng — đi trưa sớm.",a:"313 Maha Chai Rd, Samran Rat, Phra Nakhon",g:"Grab/tuk-tuk ~10 phút",c:"100–250 ฿",m:"Thipsamai Pad Thai Bangkok"},
+  {t:"13:30",n:"Xôi xoài Kor Panich",d:"Tiệm xôi xoài hơn 80 năm, xôi nước cốt dừa dẻo thơm.",a:"431–433 Tanao Rd, Phra Nakhon",g:"Đi bộ ~10 phút",c:"~100–150 ฿",m:"Kor Panich Bangkok"},
+  {t:"14:15",n:"Xích đu khổng lồ + chùa Wat Suthat",d:"Cột đu đỏ biểu tượng phố cổ; trong Wat Suthat có tranh tường đẹp, vắng khách.",a:"Bamrung Mueang Rd, Sao Chingcha, Phra Nakhon",g:"Đi bộ",c:"Wat Suthat 100 ฿",m:"Wat Suthat Bangkok"},
+  {t:"15:45",n:"Phà sang Wat Arun — chùa Bình Minh",d:"Bắt phà ở bến Tha Tien. Leo tháp chính xem toàn cảnh sông. Về lại bờ Tha Tien lúc ~17:30 ngắm Wat Arun lên đèn lúc hoàng hôn.",a:"158 Thanon Wang Doem, Wat Arun, Bangkok Yai",g:"Phà Tha Tien ~5 ฿",c:"200 ฿ · mở 8:00–18:00",m:"Wat Arun Bangkok"},
+  {t:"18:15",n:"Tàu cờ cam xuống Yaowarat",d:"Tàu Chao Phraya Express từ Tha Tien đến bến Ratchawong, đi bộ 5 phút vào phố người Hoa.",a:"Bến Tha Tien → bến Ratchawong",c:"~16 ฿",m:"Ratchawong Pier Bangkok"},
+  {t:"19:00",n:"Ăn đêm phố người Hoa Yaowarat",d:"Hủ tiếu cuộn nước tiêu Nai Lek Uan, hải sản nướng T&K Seafood (49–51 Phadung Dao Rd), quẩy chấm kaya lá dứa. Đường lên đèn đẹp nhất sau 19:00.",a:"Yaowarat Rd, Samphanthawong",c:"300–600 ฿ cả buổi",m:"Yaowarat Road Bangkok"},
+  {t:"21:30",n:"Về khách sạn",g:"Grab/Bolt ~15 phút",c:"~100 ฿",m:0}]},
+ {t:"Ngày 3",s:"Chợ · Núi Vàng · chợ hoa",it:[
+  {w:"we",t:"08:00",n:"Đi MRT ra Chatuchak",d:"Đi bộ/tuk-tuk ra ga MRT Sanam Chai, đi thẳng tới ga Kamphaeng Phet (~30 phút).",c:"~40 ฿",m:0},
+  {w:"we",t:"09:00",n:"Chợ cuối tuần Chatuchak",d:"Chợ ngoài trời lớn nhất Thái, 15.000 sạp: quần áo, gốm, đồ trang trí, quà. Chụp bản đồ khu ở cổng. Mua kem dừa, trà Thái. Trưa ăn luôn trong chợ.",a:"Kamphaeng Phet 2 Rd, Chatuchak",g:"MRT Kamphaeng Phet / BTS Mo Chit",c:"Vào cửa miễn phí · chỉ T7–CN ~9:00–18:00",m:"Chatuchak Weekend Market"},
+  {w:"wd",t:"09:00",n:"Tàu kênh Saen Saep sang Pratunam",d:"Đi bộ ra bến Phan Fa Lilat (cạnh Núi Vàng), đi tàu kênh tới bến Pratunam — kiểu đi lại của dân Bangkok, né kẹt xe.",c:"~15 ฿",m:"Phan Fa Lilat Pier"},
+  {w:"wd",t:"09:30",n:"Platinum Fashion Mall + Big C Ratchadamri",d:"Platinum: quần áo giá sỉ (mở ~9:00). Big C: mua quà khô — snack, dầu gió, kem đánh răng muối, trà Thái gói.",a:"222 Phetchaburi Rd, Ratchathewi · Big C: 97/11 Ratchadamri Rd",g:"Đi bộ từ bến Pratunam",c:"Tuỳ mua",m:"Platinum Fashion Mall"},
+  {w:"wd",t:"12:00",n:"Trưa: cơm gà Go-Ang Pratunam (biển hồng)",d:"Cơm gà Hải Nam có sao Bib Gourmand, đồng phục hồng.",a:"960–962 Phetchaburi Rd, Makkasan, Ratchathewi",c:"60–100 ฿",m:"Go-Ang Kaomunkai Pratunam"},
+  {t:"14:00",n:"Về khách sạn nghỉ trưa",d:"Bangkok trưa rất nóng — nghỉ 1–2 giờ.",m:0},
+  {t:"16:15",n:"Núi Vàng — Wat Saket",d:"Leo 344 bậc lên đỉnh, ngắm toàn cảnh phố cổ lúc hoàng hôn.",a:"344 Chakkraphatdi Phong Rd, Ban Bat, Pom Prap Sattru Phai",g:"Đi bộ/tuk-tuk ~10 phút",c:"100 ฿",m:"Wat Saket Golden Mount"},
+  {t:"18:30",n:"Chợ hoa Pak Khlong Talat",d:"Chợ hoa sỉ mở 24 giờ, đẹp nhất buổi tối: vòng hoa nhài, sen, lan.",a:"Chak Phet Rd, Wang Burapha Phirom, Phra Nakhon",g:"Grab ~10 phút",c:"Miễn phí",m:"Pak Khlong Talat"},
+  {t:"19:30",n:"Ăn tối: tom yum + gỏi đu đủ",d:"Quán bình dân đường Samsen/Phra Athit: tom yum goong, som tam, cá chiên mắm me, pad kra pao.",a:"Samsen Rd, Phra Nakhon",c:"200–400 ฿",m:"Samsen Road Bangkok"}]},
+ {t:"Ngày 4",s:"Mua quà · về",it:[
+  {t:"08:00",n:"Ăn sáng: cháo jok",d:"Cháo gạo nhuyễn với thịt viên, trứng lòng đào, gừng sợi.",c:"50–80 ฿",m:0},
+  {t:"09:00",n:"Mua quà gần nhà nghỉ",d:"7-Eleven/Tops quanh Khao San: snack, dầu gió, mỹ phẩm Thái, bánh kẹo. Đi chợ đêm hôm trước thì đã mua đủ.",c:"Tuỳ mua",m:0},
+  {t:"11:00",n:"Trưa: pad kra pao",d:"Thịt xào lá húng quế + cơm + trứng ốp la. Món cơm bình dân quốc dân.",c:"60–90 ฿",m:0},
+  {t:"12:00",n:"Xe buýt ra sân bay",d:"S1 ra BKK hoặc A4 ra DMK. Kẹt xe có thể mất 1,5 giờ — có mặt ở sân bay trước giờ bay 3 tiếng.",c:"~50–60 ฿",m:0}]}
+]},
+B:{name:"B · Cân bằng — Sukhumvit", tag:"Ở Asok, đi tàu BTS/MRT + Grab", bud:"12–18 triệu/người", days:[
+ {t:"Ngày 1",s:"Tới nơi · massage · Yaowarat",it:[
+  {t:"12:00",n:"Đáp sân bay Suvarnabhumi",d:"Nhập cảnh (TDAC). Đổi tiền ở quầy SuperRich tầng B1 (cạnh ga tàu sân bay) — tỷ giá tốt hơn quầy tầng trên.",a:"Suvarnabhumi (BKK)",m:0},
+  {t:"13:00",n:"Tàu Airport Rail Link vào phố",d:"ARL tới ga Makkasan → đi bộ sang MRT Phetchaburi → 1 ga tới MRT Sukhumvit (Asok). Tổng ~45 phút.",c:"~45 ฿ + ~20 ฿",m:"Makkasan Airport Rail Link"},
+  {t:"14:00",n:"Nhận phòng khu Asok / Phrom Phong",d:"Ở gần ga BTS Asok hoặc Phrom Phong: BTS + MRT giao nhau, đi đâu cũng tiện, nhiều quán ăn và trung tâm thương mại (Terminal 21, EmQuartier).",a:"Sukhumvit Rd, Khlong Toei Nuea, Watthana",c:"1,2–2,5 triệu đ/đêm/phòng",m:"Asok BTS Station"},
+  {t:"16:00",n:"Massage Thái 2 giờ",d:"Chuỗi Health Land sạch sẽ, thợ tay nghề ổn. Đặt trước qua web/điện thoại.",a:"55/5 Sukhumvit 21 (Asoke), Khlong Toei Nuea, Watthana",g:"Đi bộ từ BTS Asok",c:"~700–1.000 ฿",m:"Health Land Asoke"},
+  {t:"18:30",n:"MRT tới phố người Hoa",d:"MRT Sukhumvit → ga Wat Mangkon (thẳng tuyến xanh, ~20 phút). Ra cửa 1 là tới Yaowarat.",c:"~40 ฿",m:"Wat Mangkon MRT"},
+  {t:"19:00",n:"Ăn đêm Yaowarat",d:"T&K Seafood (49–51 Phadung Dao Rd) tôm, cua nướng; hủ tiếu cuộn Nai Lek Uan; quẩy kaya; chè hạt dẻ. Đi bộ dọc đường xem đèn.",a:"Yaowarat Rd, Samphanthawong",c:"400–800 ฿",m:"T&K Seafood Yaowarat"},
+  {t:"21:30",n:"MRT về khách sạn",c:"~40 ฿",m:0}]},
+ {t:"Ngày 2",s:"Hoàng cung · Wat Pho · Wat Arun · ICONSIAM",it:[
+  {t:"07:30",n:"Ăn sáng + MRT ra Hoàng cung",d:"Moo ping xôi ở xe đẩy, rồi MRT Sukhumvit → Sanam Chai (thẳng tuyến, ~30 phút).",c:"~45 ฿ tàu",m:"Sanam Chai MRT"},
+  {t:"08:30",n:"Hoàng cung + Wat Phra Kaew",d:"Ở 2–2,5 giờ. Mặc quần dài, áo che vai.",a:"Na Phra Lan Rd, Phra Borom Maha Ratchawang, Phra Nakhon",g:"Đi bộ 10 phút từ MRT Sanam Chai",c:"500 ฿ · mở 8:30–15:30",m:"Grand Palace Bangkok"},
+  {t:"11:00",n:"Wat Pho + massage 30 phút",d:"Tượng Phật nằm 46 m; massage ở trường massage Wat Pho.",a:"2 Sanam Chai Rd, Phra Nakhon",g:"Đi bộ",c:"300 ฿ + massage ~300–500 ฿",m:"Wat Pho Bangkok"},
+  {t:"12:30",n:"Trưa: Pad Thai Thipsamai",d:"Gọi pad thai bọc trứng + nước cam ép tươi.",a:"313 Maha Chai Rd, Samran Rat, Phra Nakhon",g:"Grab ~10 phút",c:"100–250 ฿",m:"Thipsamai Pad Thai Bangkok"},
+  {t:"13:45",n:"Xôi xoài Kor Panich",a:"431–433 Tanao Rd, Phra Nakhon",g:"Đi bộ ~10 phút",c:"~100–150 ฿",m:"Kor Panich Bangkok"},
+  {t:"15:30",n:"Wat Arun — chùa Bình Minh",d:"Grab về bến Tha Tien, phà qua sông. Leo tháp chính, chụp ảnh với áo truyền thống (thuê ngay cổng).",a:"158 Thanon Wang Doem, Wat Arun, Bangkok Yai",g:"Phà ~5 ฿",c:"200 ฿",m:"Wat Arun Bangkok"},
+  {t:"17:30",n:"Ngắm hoàng hôn bên sông",d:"Quay lại bờ Tha Tien, ngồi quán ven sông nhìn Wat Arun lên đèn.",m:"Tha Tien Pier"},
+  {t:"18:15",n:"Tàu sông tới ICONSIAM",d:"Tàu cờ cam Tha Tien → Sathorn, rồi thuyền miễn phí của ICONSIAM qua sông.",c:"~16 ฿",m:"ICONSIAM"},
+  {t:"18:45",n:"Ăn tối SookSiam (tầng G ICONSIAM)",d:"Chợ ẩm thực trong nhà, máy lạnh, gom món 77 tỉnh Thái. Xem show nhạc nước ngoài sông (thường buổi tối).",a:"299 Charoen Nakhon Rd, Khlong Ton Sai, Khlong San",c:"300–600 ฿",m:"SookSiam ICONSIAM"},
+  {t:"21:00",n:"Về khách sạn",g:"Grab ~30 phút hoặc BTS (đổi tuyến ở Siam)",c:"~200 ฿ Grab",m:0}]},
+ {t:"Ngày 3",s:"Chợ nổi · chợ · chợ đêm",it:[
+  {w:"we",t:"07:30",n:"Grab đi chợ nổi Khlong Lat Mayom",d:"Chợ nổi gần trung tâm nhất (~15 km), người Thái đi là chính, ít bị “chặt chém”.",g:"Grab ~40–50 phút",c:"~250–350 ฿",m:0},
+  {w:"we",t:"08:30",n:"Chợ nổi Khlong Lat Mayom",d:"Ăn sáng hải sản nướng, cá nướng muối, chè. Thuê thuyền dạo kênh 1 giờ xem nhà sàn ven kênh.",a:"Bang Ramat Rd, Taling Chan",c:"Thuyền ~100 ฿ · chỉ T7–CN",m:"Khlong Lat Mayom Floating Market"},
+  {w:"we",t:"11:15",n:"Chợ cuối tuần Chatuchak",d:"Quần áo, đồ gốm, quà. Trưa ăn trong chợ (gà nướng, kem dừa).",a:"Kamphaeng Phet 2 Rd, Chatuchak",g:"Grab ~40 phút",c:"Miễn phí vào cửa",m:"Chatuchak Weekend Market"},
+  {w:"wd",t:"09:30",n:"Nhà Jim Thompson",d:"Ngôi nhà gỗ Thái truyền thống của “vua tơ lụa”, có hướng dẫn viên tiếng Anh. Có cửa hàng lụa.",a:"6 Kasem San 2 Alley, Wang Mai, Pathum Wan",g:"BTS National Stadium",c:"~200 ฿",m:"Jim Thompson House"},
+  {w:"wd",t:"11:30",n:"MBK + Siam Paragon",d:"MBK: điện thoại, đồ rẻ. Siam Paragon: hàng hiệu + khu ẩm thực tầng G (ăn trưa luôn).",a:"Rama I Rd, Pathum Wan",g:"Đi bộ cầu nối BTS",m:"Siam Paragon"},
+  {w:"wd",t:"14:00",n:"Đạp xe Bang Krachao — “lá phổi xanh”",d:"Đi thuyền từ bến Wat Khlong Toei Nok qua sông, thuê xe đạp chạy đường bê tông giữa rừng dừa, ghé công viên Sri Nakhon Khuean Khan.",a:"Bến Wat Khlong Toei Nok → Bang Krachao, Phra Pradaeng",g:"Grab tới bến",c:"Thuyền ~10 ฿ · xe đạp ~100 ฿",m:"Wat Khlong Toei Nok Pier"},
+  {t:"15:30",n:"Về khách sạn nghỉ",m:0},
+  {t:"18:00",n:"Chợ đêm Jodd Fairs (Rama 9)",d:"Xương sống heo hầm cay “núi lửa” (leng saap), tôm nướng, sushi, trà Thái, quần áo. Kiểm tra chợ còn mở ở chỗ này không (Jodd Fairs từng dời địa điểm).",a:"Sau Central Rama 9, Ratchadaphisek Rd, Huai Khwang",g:"MRT Phra Ram 9 (2 ga từ Sukhumvit)",c:"300–600 ฿",m:"Jodd Fairs Rama 9"}]},
+ {t:"Ngày 4",s:"Cơm gà · mua quà · cà phê · về",it:[
+  {t:"07:00",n:"Gửi hành lý ở lễ tân",d:"Trả phòng sớm, gửi vali, đi chơi nhẹ buổi sáng.",m:0},
+  {t:"07:30",n:"Ăn sáng: cơm gà Go-Ang Pratunam (biển hồng)",a:"960–962 Phetchaburi Rd, Makkasan, Ratchathewi",g:"Grab ~15 phút",c:"60–100 ฿",m:"Go-Ang Kaomunkai Pratunam"},
+  {t:"09:00",n:"Platinum Fashion Mall + Big C Ratchadamri",d:"Quần áo giá sỉ; quà khô (snack, dầu gió, trà Thái gói, mỹ phẩm).",a:"222 Phetchaburi Rd · Big C: 97/11 Ratchadamri Rd",g:"Đi bộ",m:"Big C Ratchadamri"},
+  {t:"11:15",n:"Trưa: hủ tiếu thuyền ở Victory Monument",d:"Hẻm hủ tiếu thuyền ven kênh cạnh ga BTS. Bát nhỏ — ăn 4–6 bát mới no.",a:"Cạnh ga BTS Victory Monument, Ratchathewi",g:"BTS",c:"~20–30 ฿/bát",m:"Boat Noodle Alley Victory Monument"},
+  {t:"12:15",n:"Factory Coffee",d:"Quán cà phê đặc sản nổi tiếng nhất Bangkok (chủ quán từng vô địch barista Thái).",a:"49 Phaya Thai Rd, Ratchathewi",g:"BTS 1 ga tới Phaya Thai",c:"120–200 ฿",m:"Factory Coffee Bangkok"},
+  {t:"13:00",n:"Lấy hành lý → sân bay",d:"BTS về Asok lấy vali → MRT → ARL Makkasan → sân bay. Có mặt trước giờ bay 3 tiếng.",c:"~100 ฿",m:0}]}
+]},
+C:{name:"C · Thoải mái — ven sông", tag:"5 sao ven sông, Grab/xe khách sạn", bud:"25–38 triệu/người", days:[
+ {t:"Ngày 1",s:"Tới nơi · du thuyền ăn tối",it:[
+  {t:"12:00",n:"Đáp sân bay → xe về khách sạn",d:"Đặt xe đón của khách sạn, hoặc Grab (đã gồm phí cao tốc).",g:"~45–60 phút",c:"Grab ~450–600 ฿",m:0},
+  {t:"14:00",n:"Nhận phòng khách sạn 5 sao ven sông",d:"Khu Charoen Krung / Riverside — phòng nhìn ra sông, hồ bơi, có thuyền đưa đón miễn phí tới bến Sathorn.",a:"Charoen Krung Rd, Bang Rak / bờ Khlong San",c:"4–8 triệu đ/đêm",m:"Chao Phraya River hotel Charoen Krung"},
+  {t:"16:00",n:"Spa / hồ bơi khách sạn",d:"Nghỉ ngơi sau chuyến bay.",m:0},
+  {t:"18:30",n:"Du thuyền ăn tối trên sông Chao Phraya",d:"~2 giờ, buffet + nhạc, đi qua Hoàng cung, Wat Arun lên đèn. Đặt trước 2–3 ngày qua Klook, chọn tàu đón ở ICONSIAM hoặc Asiatique.",a:"Bến ICONSIAM hoặc Asiatique The Riverfront",c:"1.500–2.500 ฿",m:"Asiatique The Riverfront"},
+  {t:"21:00",n:"Dạo Asiatique",d:"Chợ đêm ven sông kiểu nhà kho cũ, vòng đu quay lớn.",a:"2194 Charoen Krung Rd, Wat Phraya Krai, Bang Kho Laem",c:"Đu quay ~500 ฿",m:"Asiatique The Riverfront"}]},
+ {t:"Ngày 2",s:"Hoàng cung · Wat Pho · Jay Fai · rooftop",it:[
+  {t:"07:30",n:"Thuyền ra Tha Chang",d:"Thuyền khách sạn tới Sathorn → tàu cờ cam/tàu du lịch (cờ xanh) tới bến Tha Chang.",c:"~30–60 ฿",m:"Tha Chang Pier"},
+  {t:"08:30",n:"Hoàng cung + Wat Phra Kaew",d:"Có thể thuê hướng dẫn viên tiếng Anh ở cổng (~1–1,5 giờ) để hiểu kỹ.",a:"Na Phra Lan Rd, Phra Borom Maha Ratchawang, Phra Nakhon",c:"500 ฿ (+ HDV)",m:"Grand Palace Bangkok"},
+  {t:"11:00",n:"Wat Pho + massage 1 giờ",a:"2 Sanam Chai Rd, Phra Nakhon",g:"Đi bộ",c:"300 ฿ + massage",m:"Wat Pho Bangkok"},
+  {t:"12:30",n:"Trưa: The Deck by Arun Residence",d:"Nhà hàng ven sông nhìn thẳng sang Wat Arun. Đặt bàn ngoài hiên.",a:"36–38 Soi Pratu Nok Yung, Maha Rat Rd, Phra Nakhon",g:"Đi bộ ~5 phút",c:"500–1.000 ฿/người",m:"The Deck Arun Residence"},
+  {t:"14:00",n:"Về khách sạn nghỉ, bơi",m:0},
+  {t:"17:30",n:"Wat Arun lúc hoàng hôn (tuỳ chọn)",d:"Hoặc ngắm từ quầy bar sân thượng ven sông.",a:"158 Thanon Wang Doem, Bangkok Yai",c:"200 ฿",m:"Wat Arun Bangkok"},
+  {t:"19:00",n:"Ăn tối: Jay Fai (sao Michelin)",d:"Bà Jay Fai đeo kính bơi đứng bếp: trứng chiên cua, tom yum khô. PHẢI đặt bàn trước nhiều tuần, không thì xếp hàng vài giờ. Kiểm tra ngày mở cửa.",a:"327 Maha Chai Rd, Samran Rat, Phra Nakhon",g:"Grab",c:"Trứng cua ~1.000–1.500 ฿",m:"Jay Fai Bangkok"},
+  {t:"21:00",n:"Sky Bar — Lebua State Tower",d:"Bar sân thượng tầng 63. Quy định trang phục: không quần đùi, không dép lê.",a:"1055 Silom Rd, Bang Rak",g:"Grab",c:"Cocktail ~1.000 ฿",m:"Sky Bar Lebua Bangkok"}]},
+ {t:"Ngày 3",s:"Chatuchak · Jim Thompson · SkyWalk",it:[
+  {w:"we",t:"09:00",n:"Chợ Chatuchak (đi sớm cho mát)",d:"Quà, đồ gốm, đồ trang trí nhà. Mua nhiều thì nhờ Grab chở về khách sạn.",a:"Kamphaeng Phet 2 Rd, Chatuchak",g:"Grab ~35–45 phút",c:"Miễn phí vào cửa",m:"Chatuchak Weekend Market"},
+  {w:"wd",t:"09:30",n:"ICONSIAM + ICONLUXE",d:"Trung tâm thương mại ven sông lớn nhất Bangkok; quà Thái cao cấp: Karmakamet, Harnn, Thann.",a:"299 Charoen Nakhon Rd, Khlong San",g:"Thuyền miễn phí từ Sathorn",m:"ICONSIAM"},
+  {t:"12:30",n:"Trưa ở Siam Paragon",d:"Khu ẩm thực tầng G, hoặc nhà hàng Thái trong trung tâm.",a:"991 Rama I Rd, Pathum Wan",g:"Grab",c:"300–800 ฿",m:"Siam Paragon"},
+  {t:"14:00",n:"Nhà Jim Thompson",d:"Nhà gỗ Thái truyền thống, vườn nhiệt đới, cửa hàng lụa.",a:"6 Kasem San 2 Alley, Wang Mai, Pathum Wan",g:"Đi bộ/Grab ~10 phút",c:"~200 ฿",m:"Jim Thompson House"},
+  {t:"16:30",n:"King Power Mahanakhon SkyWalk",d:"Sàn kính tầng 78, cao nhất Bangkok. Lên lúc hoàng hôn, mua vé online rẻ hơn.",a:"114 Narathiwas Ratchanakharin Rd, Silom, Bang Rak",g:"BTS Chong Nonsi",c:"~900–1.100 ฿",m:"Mahanakhon SkyWalk"},
+  {t:"19:00",n:"Ăn tối: Somtam Der (Silom)",d:"Gỏi đu đủ kiểu Isan có sao Bib Gourmand, gà nướng, lạp heo.",a:"5/5 Sala Daeng Rd, Silom, Bang Rak",g:"Đi bộ/Grab",c:"300–600 ฿",m:"Somtam Der Silom"}]},
+ {t:"Ngày 4",s:"Thong Lo · xôi xoài · về",it:[
+  {t:"08:00",n:"Buffet sáng khách sạn",m:0},
+  {t:"10:00",n:"Cà phê + xôi xoài Mae Varee",d:"Tiệm xôi xoài nổi tiếng nhất Thong Lo, mua thêm hộp mang ra sân bay.",a:"1 Soi Thong Lo (Sukhumvit 55), Watthana",g:"Grab",c:"~150 ฿",m:"Mae Varee Thong Lo"},
+  {t:"11:00",n:"EmQuartier / Emporium mua quà",a:"Sukhumvit Rd, Phrom Phong",g:"Grab/BTS",m:"EmQuartier"},
+  {t:"12:30",n:"Trưa nhẹ, về khách sạn lấy hành lý",m:0},
+  {t:"14:00",n:"Xe khách sạn ra sân bay",d:"Có mặt trước giờ bay 3 tiếng. King Power miễn thuế ở sân bay mua thêm quà.",c:"~450–600 ฿",m:0}]}
+]}};
+
+const FOOD = [
+ ["Pad Thai","ผัดไทย","Hủ tiếu xào tôm, đậu phộng, giá, trứng","Thipsamai — 313 Maha Chai Rd, Phra Nakhon","Thipsamai Pad Thai Bangkok"],
+ ["Tom Yum Goong","ต้มยำกุ้ง","Canh chua cay tôm sông; loại nước cốt dừa (nam khon) hoặc nước trong (nam sai)","Quán Thái bất kỳ; P'Aor (Phetchaburi Soi 5) có bản tôm hùm","P'Aor Tom Yum Bangkok"],
+ ["Som Tam","ส้มตำ","Gỏi đu đủ giã, ăn với gà nướng (gai yang) và xôi","Somtam Der — 5/5 Sala Daeng Rd, Silom","Somtam Der Silom"],
+ ["Khao Man Gai","ข้าวมันไก่","Cơm gà luộc kiểu Hải Nam, nước chấm tương gừng","Go-Ang Pratunam (biển hồng) — 960 Phetchaburi Rd","Go-Ang Kaomunkai Pratunam"],
+ ["Kuay Teow Reua","ก๋วยเตี๋ยวเรือ","Hủ tiếu thuyền nước đậm, bát nhỏ — ăn 4–6 bát","Hẻm hủ tiếu thuyền cạnh BTS Victory Monument","Boat Noodle Alley Victory Monument"],
+ ["Moo Ping","หมูปิ้ง","Thịt heo xiên nướng ướp sữa dừa, ăn với xôi","Xe đẩy buổi sáng khắp nơi","Moo Ping Bangkok"],
+ ["Pad Kra Pao","ผัดกะเพรา","Thịt băm xào lá húng quế + cơm + trứng ốp la","Mọi quán cơm bình dân","Pad Kra Pao Bangkok"],
+ ["Khao Niao Mamuang","ข้าวเหนียวมะม่วง","Xôi xoài nước cốt dừa","Kor Panich (431 Tanao Rd) · Mae Varee (Thong Lo)","Kor Panich Bangkok"],
+ ["Kuay Jab Nam Sai","ก๋วยจั๊บน้ำใส","Hủ tiếu cuộn nước tiêu, lòng heo giòn","Nai Lek Uan — Yaowarat Rd","Nai Lek Uan Yaowarat"],
+ ["Kai Jeow Poo","ไข่เจียวปู","Trứng chiên cuộn thịt cua","Jay Fai (327 Maha Chai Rd, đặt trước) · Krua Apsorn (169 Dinso Rd, rẻ hơn)","Krua Apsorn Dinso"],
+ ["Leng Saap","เล้งแซ่บ","Xương sống heo hầm chua cay chất thành “núi lửa”","Chợ đêm Jodd Fairs","Jodd Fairs Rama 9"],
+ ["Moo Kratha","หมูกระทะ","Lẩu nướng buffet kiểu Thái: nướng giữa, lẩu xung quanh","Quán đông người địa phương khu Ratchada / Huai Khwang","Moo Kratha Huai Khwang"],
+ ["Pa Tong Go","ปาท่องโก๋","Quẩy chấm kaya lá dứa","Xe quẩy Yaowarat buổi tối","Pa Tong Go Savoey Yaowarat"],
+ ["Cha Yen","ชาเย็น","Trà sữa Thái màu cam","Cha Tra Mue (hầu hết trung tâm thương mại)","ChaTraMue Bangkok"],
+ ["Roti Kluay","โรตีกล้วย","Bánh roti nhân chuối, rưới sữa đặc","Xe đẩy Khao San, chợ đêm","Roti Khao San Road"],
+ ["Massaman / Gaeng Keow Wan","แกงมัสมั่น","Cà ri massaman (béo, ngọt nhẹ) / cà ri xanh","Krua Apsorn, quán cơm Thái","Krua Apsorn Dinso"]
+];
+
+const CHECK = [
+ "Hộ chiếu còn hạn trên 6 tháng (chụp lại ảnh lưu trong điện thoại)",
+ "Đặt vé máy bay + khách sạn theo phương án đã chọn",
+ "Kiểm tra lại quy định miễn thị thực cho người Việt",
+ "Khai TDAC trong vòng 3 ngày trước khi tới (tdac.immigration.go.th)",
+ "Mua eSIM/SIM du lịch Thái",
+ "Mua bảo hiểm du lịch",
+ "Thẻ Visa/Master — báo ngân hàng mở thanh toán nước ngoài",
+ "Đổi ít baht tiền mặt (khoảng 2.000–3.000 ฿) cho ngày đầu",
+ "Cài app Grab, Bolt; tải bản đồ Bangkok offline trên Google Maps",
+ "Google Dịch: tải gói tiếng Thái offline",
+ "Quần dài / váy qua gối + áo che vai cho Hoàng cung, chùa",
+ "Kem chống nắng, nón, ô nhỏ, giày đi bộ êm",
+ "Đặt trước: massage, du thuyền, Jay Fai, SkyWalk (nếu đi phương án C)",
+ "KHÔNG mang thuốc lá điện tử",
+ "Ổ cắm: Thái dùng 220 V, phích dẹt/tròn của Việt Nam cắm được hầu hết"
+];
+
+const mapUrl = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+let plan = localStorage.getItem("bkk_plan") || "B";
+let wk = localStorage.getItem("bkk_wk") || "we";
+
+function renderPlans(){
+  document.getElementById("plans").innerHTML = Object.entries(PLANS).map(([k,p]) =>
+    `<button class="plan ${k===plan?"on":""}" data-k="${k}"><b>${esc(p.name)}</b><small>${esc(p.tag)}</small><div class="bud">${esc(p.bud)}</div></button>`).join("");
+  document.querySelectorAll(".plan").forEach(b => b.onclick = () => { plan = b.dataset.k; localStorage.setItem("bkk_plan", plan); render(); });
+}
+
+function itemHtml(i){
+  const q = i.m === 0 ? null : (i.m || i.n + ", Bangkok");
+  return `<div class="it"><div class="tm">${esc(i.t)}</div><div>
+    <h4>${esc(i.n)}</h4>
+    ${i.d ? `<p>${esc(i.d)}</p>` : ""}
+    ${i.a ? `<p class="meta">📌 <b>Địa chỉ:</b> ${esc(i.a)}</p>` : ""}
+    ${i.g ? `<p class="meta">🚆 <b>Đi:</b> ${esc(i.g)}</p>` : ""}
+    ${i.c ? `<p class="meta">💰 ${esc(i.c)}</p>` : ""}
+    ${q ? `<a class="map" target="_blank" rel="noopener" href="${mapUrl(q)}">📍 Bản đồ</a>` : ""}
+  </div></div>`;
+}
+
+function renderDays(){
+  const p = PLANS[plan];
+  document.getElementById("planName").textContent = p.name;
+  document.getElementById("days").innerHTML = p.days.map(d =>
+    `<div class="day"><h3>${esc(d.t)}<span>${esc(d.s)}</span></h3>${
+      d.it.filter(i => !i.w || i.w === wk).map(itemHtml).join("")}</div>`).join("");
+  document.querySelectorAll("#wk button").forEach(b => b.classList.toggle("on", b.dataset.w === wk));
+}
+
+function renderFood(){
+  document.getElementById("food").innerHTML = FOOD.map(([n,th,d,w,q]) =>
+    `<div class="card"><h3>${esc(n)} <small>${esc(th)}</small></h3><p>${esc(d)}</p>
+     <p class="meta">🍴 ${esc(w)}</p><a class="map" target="_blank" rel="noopener" href="${mapUrl(q)}">📍 Bản đồ</a></div>`).join("");
+}
+
+function renderCheck(){
+  const saved = JSON.parse(localStorage.getItem("bkk_chk") || "[]");
+  document.getElementById("chk").innerHTML = CHECK.map((c,ix) =>
+    `<li class="${saved.includes(ix)?"done":""}"><label><input type="checkbox" data-i="${ix}" ${saved.includes(ix)?"checked":""}>${esc(c)}</label></li>`).join("");
+  document.querySelectorAll("#chk input").forEach(cb => cb.onchange = () => {
+    const on = [...document.querySelectorAll("#chk input")].filter(x => x.checked).map(x => +x.dataset.i);
+    localStorage.setItem("bkk_chk", JSON.stringify(on));
+    cb.closest("li").classList.toggle("done", cb.checked);
+  });
+}
+
+document.querySelectorAll("#wk button").forEach(b => b.onclick = () => { wk = b.dataset.w; localStorage.setItem("bkk_wk", wk); renderDays(); });
+function render(){ renderPlans(); renderDays(); }
+render(); renderFood(); renderCheck();
+</script>
+</body>
+</html>
